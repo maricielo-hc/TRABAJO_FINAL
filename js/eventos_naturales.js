@@ -56,6 +56,13 @@ const eventosNaturales = [
     "lon": -77.65039
   },
   {
+    "tipo": "Incendio",
+    "fecha": "2026-11-28",
+    "hora": "21:20",
+    "lat": -7.808,
+    "lon": -79.27326
+  },
+  {
     "tipo": "Sismo",
     "fecha": "2026-11-28T02:55:35.595Z",
     "lugar": "26 km NNW of Cuya, Chile",
