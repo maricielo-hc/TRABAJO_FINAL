@@ -56,6 +56,20 @@
     "lon": -68.19875
   },
   {
+    "tipo": "Incendio",
+    "fecha": "2026-11-29",
+    "hora": "13:25",
+    "lat": -14.27917,
+    "lon": -71.23052
+  },
+  {
+    "tipo": "Incendio",
+    "fecha": "2026-11-29",
+    "hora": "13:25",
+    "lat": -14.4544,
+    "lon": -72.08724
+  },
+  {
     "tipo": "Sismo",
     "fecha": "2026-11-28T02:55:35.595Z",
     "lugar": "26 km NNW of Cuya, Chile",
@@ -70,13 +84,5 @@
     "magnitud": "4.5",
     "lat": -15.3841,
     "lon": -75.766
-  },
-  {
-    "tipo": "Sismo",
-    "fecha": "2026-11-22T21:35:31.763Z",
-    "lugar": "9 km N of Carhuamayo, Peru",
-    "magnitud": "5.4",
-    "lat": -10.8345,
-    "lon": -76.0169
   }
 ]
