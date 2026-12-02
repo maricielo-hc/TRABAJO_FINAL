@@ -144,7 +144,7 @@ const articulos = [
     "url": "https://es.mongabay.com/custom-story/2026/10/reportaje-fotografico-nutria-gigante-especie-amenazada-lucha-por-sobrevivir-sudamerica/"
   },
   {
-    "titulo": "Última actualización automática - Tue Dec  1 13:46:06 2026",
+    "titulo": "Última actualización automática - Wed Dec  2 14:48:06 2026",
     "imagen": "",
     "fecha": "",
     "url": "#"
