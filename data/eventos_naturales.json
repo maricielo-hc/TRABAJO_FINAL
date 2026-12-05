@@ -1,66 +1,11 @@
 [
   {
-    "tipo": "Incendio",
-    "fecha": "2026-12-03",
-    "hora": "21:12",
-    "lat": -13.87897,
-    "lon": -73.00853
-  },
-  {
-    "tipo": "Incendio",
-    "fecha": "2026-12-03",
-    "hora": "21:12",
-    "lat": -13.88129,
-    "lon": -73.02239
-  },
-  {
-    "tipo": "Incendio",
-    "fecha": "2026-12-03",
-    "hora": "21:12",
-    "lat": -13.79399,
-    "lon": -76.16751
-  },
-  {
-    "tipo": "Incendio",
-    "fecha": "2026-12-03",
-    "hora": "21:12",
-    "lat": -13.65058,
-    "lon": -76.07346
-  },
-  {
-    "tipo": "Incendio",
-    "fecha": "2026-12-03",
-    "hora": "21:12",
-    "lat": -13.17647,
-    "lon": -75.82917
-  },
-  {
-    "tipo": "Incendio",
-    "fecha": "2026-12-03",
-    "hora": "21:12",
-    "lat": -13.17792,
-    "lon": -75.83839
-  },
-  {
-    "tipo": "Incendio",
-    "fecha": "2026-12-03",
-    "hora": "21:14",
-    "lat": -8.95809,
-    "lon": -78.53294
-  },
-  {
-    "tipo": "Incendio",
-    "fecha": "2026-12-03",
-    "hora": "21:14",
-    "lat": -8.64733,
-    "lon": -77.63784
-  },
-  {
-    "tipo": "Incendio",
-    "fecha": "2026-12-03",
-    "hora": "21:14",
-    "lat": -7.32855,
-    "lon": -79.38224
+    "tipo": "Sismo",
+    "fecha": "2026-12-05T09:12:04.372Z",
+    "lugar": "23 km W of Palora, Ecuador",
+    "magnitud": "4.5",
+    "lat": -1.7153,
+    "lon": -78.172
   },
   {
     "tipo": "Sismo",
