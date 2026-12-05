@@ -1,5 +1,26 @@
 const eventosNaturales = [
   {
+    "tipo": "Incendio",
+    "fecha": "2026-12-05",
+    "hora": "20:50",
+    "lat": -11.42395,
+    "lon": -74.50269
+  },
+  {
+    "tipo": "Incendio",
+    "fecha": "2026-12-05",
+    "hora": "20:50",
+    "lat": -11.42528,
+    "lon": -74.51218
+  },
+  {
+    "tipo": "Incendio",
+    "fecha": "2026-12-05",
+    "hora": "20:48",
+    "lat": -16.32623,
+    "lon": -70.70464
+  },
+  {
     "tipo": "Sismo",
     "fecha": "2026-12-05T09:12:04.372Z",
     "lugar": "23 km W of Palora, Ecuador",
