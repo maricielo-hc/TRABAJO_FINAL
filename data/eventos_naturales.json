@@ -22,6 +22,14 @@
   },
   {
     "tipo": "Sismo",
+    "fecha": "2026-12-05T21:55:39.475Z",
+    "lugar": "88 km NW of Campo Verde, Peru",
+    "magnitud": "4.7",
+    "lat": -8.0127,
+    "lon": -75.459
+  },
+  {
+    "tipo": "Sismo",
     "fecha": "2026-12-05T09:12:04.372Z",
     "lugar": "23 km W of Palora, Ecuador",
     "magnitud": "4.5",
