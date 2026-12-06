@@ -21,6 +21,13 @@ const eventosNaturales = [
     "lon": -70.70464
   },
   {
+    "tipo": "Incendio",
+    "fecha": "2026-12-06",
+    "hora": "19:51",
+    "lat": -5.3489,
+    "lon": -68.38731
+  },
+  {
     "tipo": "Sismo",
     "fecha": "2026-12-05T21:55:39.475Z",
     "lugar": "88 km NW of Campo Verde, Peru",
