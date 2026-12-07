@@ -1,5 +1,17 @@
 const articulos = [
   {
+    "titulo": "De los nidos al mercado ilegal: así opera el tráfico de loros en Chiapas, México",
+    "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/12/04050344/trafico-de-loros-chiapas-mexico-1-768x512.jpg",
+    "fecha": "Dec 07, 2026",
+    "url": "https://es.mongabay.com/2026/12/trafico-ilegal-loros-chiapas-mexico/"
+  },
+  {
+    "titulo": "Colombia: lo que las aves nos enseñan sobre la recuperación del bosque seco tropical después de un incendio",
+    "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/11/27183750/Los-colibries-son-polinizadores-fundamentales-para-el-bosque-Colombia-768x511.jpg",
+    "fecha": "Dec 07, 2026",
+    "url": "https://es.mongabay.com/2026/12/colombia-aves-recuperacion-bosque-seco-tropical-incendio/"
+  },
+  {
     "titulo": "La selva vuelve a aullar en Argentina: el retorno del mono carayá negro y dorado a la provincia de Misiones",
     "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/12/04190242/FOTO-CARAYA-PORTADA-IMG-20250312-WA0092-768x512.jpg",
     "fecha": "Dec 05, 2026",
@@ -8412,7 +8424,7 @@ const articulos = [
     "url": "https://es.mongabay.com/2016/07/el-misterioso-yaguarundi/"
   },
   {
-    "titulo": "Última actualización automática - Mon Dec  7 05:53:33 2026",
+    "titulo": "Última actualización automática - Mon Dec  7 18:17:29 2026",
     "imagen": "",
     "fecha": "",
     "url": "#"
