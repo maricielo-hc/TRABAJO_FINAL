@@ -1,15 +1,21 @@
 const articulos = [
   {
+    "titulo": "Colombia: lo que las aves nos enseñan sobre la recuperación del bosque seco tropical después de un incendio",
+    "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/11/27183750/Los-colibries-son-polinizadores-fundamentales-para-el-bosque-Colombia-768x511.jpg",
+    "fecha": "Dec 08, 2026",
+    "url": "https://es.mongabay.com/2026/12/colombia-aves-recuperacion-bosque-seco-tropical-incendio/"
+  },
+  {
+    "titulo": "Comunidades del golfo de México protegen más de 10 mil nidos de tortugas marinas",
+    "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/11/27142216/portada1-768x512.jpg",
+    "fecha": "Dec 08, 2026",
+    "url": "https://es.mongabay.com/2026/12/comunidades-golfo-mexico-protegen-miles-nidos-tortugas-marinas/"
+  },
+  {
     "titulo": "De los nidos al mercado ilegal: así opera el tráfico de loros en Chiapas, México",
     "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/12/04050344/trafico-de-loros-chiapas-mexico-1-768x512.jpg",
     "fecha": "Dec 07, 2026",
     "url": "https://es.mongabay.com/2026/12/trafico-ilegal-loros-chiapas-mexico/"
-  },
-  {
-    "titulo": "Colombia: lo que las aves nos enseñan sobre la recuperación del bosque seco tropical después de un incendio",
-    "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/11/27183750/Los-colibries-son-polinizadores-fundamentales-para-el-bosque-Colombia-768x511.jpg",
-    "fecha": "Dec 07, 2026",
-    "url": "https://es.mongabay.com/2026/12/colombia-aves-recuperacion-bosque-seco-tropical-incendio/"
   },
   {
     "titulo": "La selva vuelve a aullar en Argentina: el retorno del mono carayá negro y dorado a la provincia de Misiones",
@@ -598,12 +604,6 @@ const articulos = [
     "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/07/14225907/1-OCELOTE-REINSERTADO-768x512.jpeg",
     "fecha": "Jul 22, 2026",
     "url": "https://es.mongabay.com/2026/07/leucemia-moquillo-enfermedades-animales-domesticos-acechan-ocelote-ecuador/"
-  },
-  {
-    "titulo": "Enfermedades de animales domésticos acorralan al gato colocolo en Chile",
-    "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/07/14184651/PORTADA-Gato-colocolo-Francisco-Andreas-Colocolo_-768x512.jpg",
-    "fecha": "Jul 22, 2026",
-    "url": "https://es.mongabay.com/2026/07/enfermedades-animales-domesticos-acorralan-gato-colocolo-chile/"
   },
   {
     "titulo": "Cuando la carretera divide el bosque: los pasos de fauna reducen atropellamientos, pero requieren un sistema integral | ESTUDIO",
@@ -8418,7 +8418,7 @@ const articulos = [
     "url": "https://es.mongabay.com/2016/07/el-misterioso-yaguarundi/"
   },
   {
-    "titulo": "Última actualización automática - Tue Dec  8 09:34:05 2026",
+    "titulo": "Última actualización automática - Tue Dec  8 23:03:26 2026",
     "imagen": "",
     "fecha": "",
     "url": "#"
