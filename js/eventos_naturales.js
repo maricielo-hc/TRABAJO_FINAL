@@ -1,19 +1,5 @@
 const eventosNaturales = [
   {
-    "tipo": "Incendio",
-    "fecha": "2026-12-07",
-    "hora": "20:29",
-    "lat": -6.53637,
-    "lon": -74.88903
-  },
-  {
-    "tipo": "Incendio",
-    "fecha": "2026-12-07",
-    "hora": "20:29",
-    "lat": -4.28294,
-    "lon": -74.01053
-  },
-  {
     "tipo": "Sismo",
     "fecha": "2026-12-08T00:01:07.511Z",
     "lugar": "65 km WSW of Las Yaras, Peru",
