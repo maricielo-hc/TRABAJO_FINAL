@@ -1,15 +1,21 @@
 const articulos = [
   {
+    "titulo": "Comunidades del golfo de México protegen más de 10 mil nidos de tortugas marinas",
+    "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/11/27142216/portada1-768x512.jpg",
+    "fecha": "Dec 09, 2026",
+    "url": "https://es.mongabay.com/2026/12/comunidades-golfo-mexico-protegen-miles-nidos-tortugas-marinas/"
+  },
+  {
+    "titulo": "Balance ambiental de Argentina 2026: alerta por boom minero y de hidrocarburos mientras bosques y glaciares quedan en el ojo de la tormenta",
+    "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/05/06144916/Movilizacion-ciudadana-del-8-de-abril-en-defensa-de-los-glaciares-Argentina-Foto-cortesia-Santiago-Pellegrini-768x512.jpg",
+    "fecha": "Dec 09, 2026",
+    "url": "https://es.mongabay.com/2026/12/balance-ambiental-argentina-2026-boom-minero-hidrocarburos-bosques-glaciares/"
+  },
+  {
     "titulo": "Colombia: lo que las aves nos enseñan sobre la recuperación del bosque seco tropical después de un incendio",
     "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/11/27183750/Los-colibries-son-polinizadores-fundamentales-para-el-bosque-Colombia-768x511.jpg",
     "fecha": "Dec 08, 2026",
     "url": "https://es.mongabay.com/2026/12/colombia-aves-recuperacion-bosque-seco-tropical-incendio/"
-  },
-  {
-    "titulo": "Comunidades del golfo de México protegen más de 10 mil nidos de tortugas marinas",
-    "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/11/27142216/portada1-768x512.jpg",
-    "fecha": "Dec 08, 2026",
-    "url": "https://es.mongabay.com/2026/12/comunidades-golfo-mexico-protegen-miles-nidos-tortugas-marinas/"
   },
   {
     "titulo": "De los nidos al mercado ilegal: así opera el tráfico de loros en Chiapas, México",
@@ -460,12 +466,6 @@ const articulos = [
     "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/08/28214418/oo_1742761-768x512.jpg",
     "fecha": "Aug 29, 2026",
     "url": "https://es.mongabay.com/short-article/2026/08/nueva-rana-descubierta-bosques-nublados-colombia-nombre-inspirado-crisis-climatica/"
-  },
-  {
-    "titulo": "Ineficiencia institucional convierte a Galápagos en nodo logístico del tráfico ilegal de especies y del crimen organizado",
-    "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/08/28151500/PORTADA-1-768x512.jpg",
-    "fecha": "Aug 28, 2026",
-    "url": "https://es.mongabay.com/2026/08/ineficiencia-institucional-galapagos-trafico-ilegal-especies-crimen-organizado/"
   },
   {
     "titulo": "El mono volador y los secretos de Amacayacu, en una región de Colombia con la mayor diversidad de primates del mundo | Reportaje fotográfico",
@@ -6673,7 +6673,7 @@ const articulos = [
   },
   {
     "titulo": "Quince años monitoreando primates en el parque Yasuní de Ecuador | Entrevista a Galo Zapata-Ríos",
-    "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2020/06/07033208/RCueva_Titi-rojiso-Pleuturocebus-discolor-768x512.jpg",
+    "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2020/06/07033208/RCueva_Titi-rojiso-Pleuturocebus-discolor-e1796859309973-768x512.jpg",
     "fecha": "Jun 10, 2020",
     "url": "https://es.mongabay.com/2020/06/conservacion-de-primates-en-ecuador-parque-yasuni/"
   },
@@ -8418,7 +8418,7 @@ const articulos = [
     "url": "https://es.mongabay.com/2016/07/el-misterioso-yaguarundi/"
   },
   {
-    "titulo": "Última actualización automática - Wed Dec  9 09:12:11 2026",
+    "titulo": "Última actualización automática - Thu Dec 10 02:15:25 2026",
     "imagen": "",
     "fecha": "",
     "url": "#"
