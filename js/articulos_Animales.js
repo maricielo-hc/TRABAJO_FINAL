@@ -1,5 +1,11 @@
 const articulos = [
   {
+    "titulo": "Brasil: la recuperación del guacamayo de Lear se podría estar frenando tras dos décadas de crecimiento",
+    "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/12/10184229/guacamayo-lear-frena-crecimiento-en-brasil-mongabay-latam-estudio-768x511.jpg",
+    "fecha": "Dec 10, 2026",
+    "url": "https://es.mongabay.com/short-article/2026/12/alertan-freno-recuperacion-guacamayo-lear-tras-decadas-crecimiento-brasil/"
+  },
+  {
     "titulo": "Comunidades del golfo de México protegen más de 10 mil nidos de tortugas marinas",
     "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/11/27142216/portada1-768x512.jpg",
     "fecha": "Dec 09, 2026",
@@ -468,6 +474,12 @@ const articulos = [
     "url": "https://es.mongabay.com/short-article/2026/08/nueva-rana-descubierta-bosques-nublados-colombia-nombre-inspirado-crisis-climatica/"
   },
   {
+    "titulo": "Ineficiencia institucional convierte a Galápagos en nodo logístico del tráfico ilegal de especies y del crimen organizado",
+    "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/08/28151500/PORTADA-1-768x512.jpg",
+    "fecha": "Aug 28, 2026",
+    "url": "https://es.mongabay.com/2026/08/ineficiencia-institucional-galapagos-trafico-ilegal-especies-crimen-organizado/"
+  },
+  {
     "titulo": "El mono volador y los secretos de Amacayacu, en una región de Colombia con la mayor diversidad de primates del mundo | Reportaje fotográfico",
     "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2022/07/13194503/00-Pithecia-monachus-PAOLAGUALTEROS-768x512.jpg",
     "fecha": "Aug 28, 2026",
@@ -676,12 +688,6 @@ const articulos = [
     "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/07/06003937/Sergio-Veas-en-extraccion-de-locos.-Credito-Rodrigo-Sanchez_UW_LoRes_061123_0001-e1783299011495-768x472.jpg",
     "fecha": "Jul 07, 2026",
     "url": "https://es.mongabay.com/2026/07/chile-pescadores-artesanales-refugios-marinos-erizo-negro-reviven-bosques-submarinos/"
-  },
-  {
-    "titulo": "Perú: empresario investigado por tráfico ilegal de especies y crimen organizado continúa exportando aletas de tiburones protegidos",
-    "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/07/05230041/Analysis-4-768x512.jpg",
-    "fecha": "Jul 06, 2026",
-    "url": "https://es.mongabay.com/2026/07/peru-empresario-investigado-trafico-ilegal-especies-crimen-organizado-continua-exportando-aletas-tiburones-protegidos/"
   },
   {
     "titulo": "Chile: perros y redes de pesca están matando a los chungungos, las amenazadas nutrias felinas del mar | ENTREVISTA",
@@ -8418,7 +8424,7 @@ const articulos = [
     "url": "https://es.mongabay.com/2016/07/el-misterioso-yaguarundi/"
   },
   {
-    "titulo": "Última actualización automática - Thu Dec 10 02:15:25 2026",
+    "titulo": "Última actualización automática - Thu Dec 10 21:56:03 2026",
     "imagen": "",
     "fecha": "",
     "url": "#"
