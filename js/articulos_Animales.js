@@ -1,5 +1,11 @@
 const articulos = [
   {
+    "titulo": "Reportaje fotográfico | Mantarrayas gigantes seguidas por satélite revelan sus extensas rutas por Centroamérica",
+    "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/10/31020238/Jeffry-Madrigal_2-768x512.jpg",
+    "fecha": "Dec 11, 2026",
+    "url": "https://es.mongabay.com/custom-story/2026/12/reportaje-fotografico-mantarrayas-gigantes-satelite-revelan-extensas-rutas-centroamerica/"
+  },
+  {
     "titulo": "Brasil: la recuperación del guacamayo de Lear se podría estar frenando tras dos décadas de crecimiento",
     "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/12/10184229/guacamayo-lear-frena-crecimiento-en-brasil-mongabay-latam-estudio-768x511.jpg",
     "fecha": "Dec 10, 2026",
@@ -8424,7 +8430,7 @@ const articulos = [
     "url": "https://es.mongabay.com/2016/07/el-misterioso-yaguarundi/"
   },
   {
-    "titulo": "Última actualización automática - Fri Dec 11 13:21:22 2026",
+    "titulo": "Última actualización automática - Sat Dec 12 09:09:49 2026",
     "imagen": "",
     "fecha": "",
     "url": "#"
