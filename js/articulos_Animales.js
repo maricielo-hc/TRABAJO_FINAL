@@ -1,5 +1,17 @@
 const articulos = [
   {
+    "titulo": "S. Maria: la nueva «serpiente ciega» nombrada en homenaje a una mujer esclavizada que ayudó a restaurar un bosque en Brasil",
+    "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/12/14205131/c2-768x512.jpg",
+    "fecha": "Dec 14, 2026",
+    "url": "https://es.mongabay.com/short-article/2026/12/nueva-serpiente-ciega-nombrada-homenaje-mujer-esclavizada-ayudo-restaurar-bosque-brasil/"
+  },
+  {
+    "titulo": "Los mejores reportajes ambientales de México 2026: de los defensores que resisten el crimen organizado a la fauna protegida a pesar del desfinanciamiento",
+    "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2025/09/24020645/presupuesto-mexico-2026-areas-naturales-cambio-climatico5-768x512.jpeg",
+    "fecha": "Dec 14, 2026",
+    "url": "https://es.mongabay.com/2026/12/mejores-reportajes-ambientales-mexico-2026-defensores-resisten-fauna-protegida-desfinanciamiento/"
+  },
+  {
     "titulo": "Del guacamayo de Lear al momoto guatemalteco: aves amenazadas por la pérdida de sus hábitats  | Coyuntura ambiental",
     "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/11/10050112/PHOTO-2026-07-02-15-31-04-768x512.jpg",
     "fecha": "Dec 12, 2026",
@@ -1240,6 +1252,12 @@ const articulos = [
     "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/01/28193343/portada-orcas-1-768x512.jpg",
     "fecha": "Jan 29, 2026",
     "url": "https://es.mongabay.com/2026/01/mexico-primer-registro-orcas-depredando-tiburones-estudio/"
+  },
+  {
+    "titulo": "Sin playas ni protección legal: la odisea de las tortugas marinas más grandes del mundo para anidar en Ecuador",
+    "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/01/28042550/nacimiento-laud-2021-768x512.jpeg",
+    "fecha": "Jan 28, 2026",
+    "url": "https://es.mongabay.com/2026/01/sin-playas-proteccion-legal-odisea-tortuga-laud-anidar-ecuador/"
   },
   {
     "titulo": "Los tiburones y una ventana al pasado: cómo era el Pacífico Este Tropical antes de la pesca indiscriminada | ESTUDIO",
@@ -8442,7 +8460,7 @@ const articulos = [
     "url": "https://es.mongabay.com/2016/07/el-misterioso-yaguarundi/"
   },
   {
-    "titulo": "Última actualización automática - Mon Dec 14 12:06:07 2026",
+    "titulo": "Última actualización automática - Tue Dec 15 10:00:54 2026",
     "imagen": "",
     "fecha": "",
     "url": "#"
