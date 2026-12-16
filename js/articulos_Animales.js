@@ -2,7 +2,7 @@ const articulos = [
   {
     "titulo": "S. Maria: la nueva «serpiente ciega» nombrada en homenaje a una mujer esclavizada que ayudó a restaurar un bosque en Brasil",
     "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/12/14205131/c2-768x512.jpg",
-    "fecha": "Dec 14, 2026",
+    "fecha": "Dec 15, 2026",
     "url": "https://es.mongabay.com/short-article/2026/12/nueva-serpiente-ciega-nombrada-homenaje-mujer-esclavizada-ayudo-restaurar-bosque-brasil/"
   },
   {
@@ -646,6 +646,12 @@ const articulos = [
     "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/07/14225907/1-OCELOTE-REINSERTADO-768x512.jpeg",
     "fecha": "Jul 22, 2026",
     "url": "https://es.mongabay.com/2026/07/leucemia-moquillo-enfermedades-animales-domesticos-acechan-ocelote-ecuador/"
+  },
+  {
+    "titulo": "Enfermedades de animales domésticos acorralan al gato colocolo en Chile",
+    "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/07/14184651/PORTADA-Gato-colocolo-Francisco-Andreas-Colocolo_-768x512.jpg",
+    "fecha": "Jul 22, 2026",
+    "url": "https://es.mongabay.com/2026/07/enfermedades-animales-domesticos-acorralan-gato-colocolo-chile/"
   },
   {
     "titulo": "Cuando la carretera divide el bosque: los pasos de fauna reducen atropellamientos, pero requieren un sistema integral | ESTUDIO",
@@ -8460,7 +8466,7 @@ const articulos = [
     "url": "https://es.mongabay.com/2016/07/el-misterioso-yaguarundi/"
   },
   {
-    "titulo": "Última actualización automática - Tue Dec 15 10:00:54 2026",
+    "titulo": "Última actualización automática - Wed Dec 16 05:35:56 2026",
     "imagen": "",
     "fecha": "",
     "url": "#"
