@@ -1,5 +1,11 @@
 const articulos = [
   {
+    "titulo": "Un nuevo murciélago con cara de perro revela la extraordinaria biodiversidad del bosque de la Mata Atlántica",
+    "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/12/16214919/IMG_9361_edit-768x512.jpg",
+    "fecha": "Dec 16, 2026",
+    "url": "https://es.mongabay.com/short-article/2026/12/nuevo-murcielago-cara-perro-revela-extraordinaria-biodiversidad-bosque-mata-atlantica/"
+  },
+  {
     "titulo": "S. Maria: la nueva «serpiente ciega» nombrada en homenaje a una mujer esclavizada que ayudó a restaurar un bosque en Brasil",
     "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/12/14205131/c2-768x512.jpg",
     "fecha": "Dec 15, 2026",
@@ -8472,7 +8478,7 @@ const articulos = [
     "url": "https://es.mongabay.com/2016/07/el-misterioso-yaguarundi/"
   },
   {
-    "titulo": "Última actualización automática - Wed Dec 16 16:43:16 2026",
+    "titulo": "Última actualización automática - Wed Dec 16 23:49:32 2026",
     "imagen": "",
     "fecha": "",
     "url": "#"
