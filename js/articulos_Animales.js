@@ -144,7 +144,7 @@ const articulos = [
     "url": "https://es.mongabay.com/short-article/2026/11/describe-dos-nuevas-especies-monos-aulladores-amazonicos/"
   },
   {
-    "titulo": "Última actualización automática - Thu Dec 17 21:43:58 2026",
+    "titulo": "Última actualización automática - Fri Dec 18 03:40:01 2026",
     "imagen": "",
     "fecha": "",
     "url": "#"
