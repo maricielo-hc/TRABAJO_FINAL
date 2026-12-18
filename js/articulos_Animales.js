@@ -1,5 +1,23 @@
 const articulos = [
   {
+    "titulo": "Cámaras registran el abandono de las aves guaneras en las islas de Perú tras el impacto de El Niño",
+    "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/12/17114140/751399cd-a8e3-4b28-9325-5da700ae6dd7-768x512.jpg",
+    "fecha": "Dec 18, 2026",
+    "url": "https://es.mongabay.com/2026/12/camaras-registran-abandono-aves-guaneras-islas-peru-impacto-el-nino/"
+  },
+  {
+    "titulo": "Los mejores reportajes ambientales de Bolivia en 2026: de los pueblos indígenas al borde de la desaparición a la protección de especies nuevas y olvidadas",
+    "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/10/02232647/Copy-of-Copy-of-DJI_0095-1200x800-1-768x512.jpg",
+    "fecha": "Dec 18, 2026",
+    "url": "https://es.mongabay.com/2026/12/mejores-reportajes-ambientales-bolivia-2026-pueblos-indigenas-desaparicion-proteccion-especies/"
+  },
+  {
+    "titulo": "El yunco vence al conejo europeo, especie invasora que le había quitado su hogar en la isla Choros de Chile | Reportaje fotográfico",
+    "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2019/02/01225747/yuncos-768x512.jpg",
+    "fecha": "Dec 18, 2026",
+    "url": "https://es.mongabay.com/custom-story/2026/12/ave-yunco-vence-conejo-europeo-especie-invasora-isla-choros-chile-reportaje-fotografico/"
+  },
+  {
     "titulo": "Heridas por embarcaciones y artes de pesca: las cicatrices de las mantarrayas del Caribe mexicano revelan los límites de la protección marina",
     "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/12/17204639/AD6I0988-manta-gigante-scaled-1-768x512.jpeg",
     "fecha": "Dec 17, 2026",
@@ -408,6 +426,12 @@ const articulos = [
     "url": "https://es.mongabay.com/short-article/2026/09/argentina-hallan-muertas-crias-ballena-franca-austral-peninsula-valdes/"
   },
   {
+    "titulo": "La “autopista arbórea” de la Chiquitania en Bolivia: estudio revela la vida oculta en las copas de los árboles",
+    "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/09/18170533/1-PORTADA-768x512.jpg",
+    "fecha": "Sep 25, 2026",
+    "url": "https://es.mongabay.com/2026/09/estudio-revela-vida-oculta-copas-arboles-bolivia/"
+  },
+  {
     "titulo": "Iguana verde: la voraz especie invasora que causa estragos ecológicos y millonarias pérdidas en el Caribe | Reportaje fotográfico",
     "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/01/29130151/Iguana-iguana-1-768x512.jpg",
     "fecha": "Sep 25, 2026",
@@ -418,12 +442,6 @@ const articulos = [
     "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/07/22140808/hidrocarburos-en-el-mar-argentino-Foto-Gobierno-de-Argentina-768x512.jpeg",
     "fecha": "Sep 24, 2026",
     "url": "https://es.mongabay.com/2026/09/malvinas-argentinos-advierten-impactos-ambientales-proyecto-petrolero-sea-lion-autorizado-reino-unido/"
-  },
-  {
-    "titulo": "Proyecto de parque acuático más grande de Latinoamérica amenaza al jaguar y las tortugas marinas en México",
-    "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/09/15165025/Jaguar-3-768x512.jpg",
-    "fecha": "Sep 23, 2026",
-    "url": "https://es.mongabay.com/2026/09/mexico-proyecto-parque-acuatico-amenaza-jaguar-tortugas-marinas/"
   },
   {
     "titulo": "El rugido del mar: bioacústica comunitaria para entender cómo el cambio climático afecta al pez mero del Caribe en México",
@@ -982,12 +1000,6 @@ const articulos = [
     "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/04/29175529/3.-Atelocynus-microtis-Guido-AyalaMariga-Viscarra-Camera-Traps-WCS-Bolivia-2-768x512.jpg",
     "fecha": "May 06, 2026",
     "url": "https://es.mongabay.com/2026/05/bolivia-reunen-por-primera-vez-mas-de-4-mil-fotos-del-perro-fantasma-el-canido-mas-huidizo-de-la-amazonia-estudio/"
-  },
-  {
-    "titulo": "Marsopa espinosa en Perú: pesca incidental amenaza a esta especie en la costa norte de La Libertad",
-    "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/04/29123525/marsopa-espinosa-3-768x512.jpg",
-    "fecha": "May 05, 2026",
-    "url": "https://es.mongabay.com/2026/05/marsopa-espinosa-en-peru-pesca-incidental-amenaza-a-esta-especie-en-la-costa-norte-de-la-libertad/"
   },
   {
     "titulo": "El fraude que hace pasar tiburones por peces espada, corvinas y tollos en mercados de Sudamérica",
@@ -8490,7 +8502,7 @@ const articulos = [
     "url": "https://es.mongabay.com/2016/07/el-misterioso-yaguarundi/"
   },
   {
-    "titulo": "Última actualización automática - Fri Dec 18 11:59:57 2026",
+    "titulo": "Última actualización automática - Fri Dec 18 17:22:22 2026",
     "imagen": "",
     "fecha": "",
     "url": "#"
