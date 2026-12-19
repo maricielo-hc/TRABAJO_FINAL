@@ -1,5 +1,11 @@
 const articulos = [
   {
+    "titulo": "El yunco vence al conejo europeo, especie invasora que le había quitado su hogar en la isla Choros de Chile | Reportaje fotográfico",
+    "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2019/02/01225747/yuncos-768x512.jpg",
+    "fecha": "Dec 18, 2026",
+    "url": "https://es.mongabay.com/custom-story/2026/12/ave-yunco-vence-conejo-europeo-especie-invasora-isla-choros-chile-reportaje-fotografico/"
+  },
+  {
     "titulo": "Cámaras registran el abandono de las aves guaneras en las islas de Perú tras el impacto de El Niño",
     "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/12/17114140/751399cd-a8e3-4b28-9325-5da700ae6dd7-768x512.jpg",
     "fecha": "Dec 18, 2026",
@@ -10,12 +16,6 @@ const articulos = [
     "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/10/02232647/Copy-of-Copy-of-DJI_0095-1200x800-1-768x512.jpg",
     "fecha": "Dec 18, 2026",
     "url": "https://es.mongabay.com/2026/12/mejores-reportajes-ambientales-bolivia-2026-pueblos-indigenas-desaparicion-proteccion-especies/"
-  },
-  {
-    "titulo": "El yunco vence al conejo europeo, especie invasora que le había quitado su hogar en la isla Choros de Chile | Reportaje fotográfico",
-    "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2019/02/01225747/yuncos-768x512.jpg",
-    "fecha": "Dec 18, 2026",
-    "url": "https://es.mongabay.com/custom-story/2026/12/ave-yunco-vence-conejo-europeo-especie-invasora-isla-choros-chile-reportaje-fotografico/"
   },
   {
     "titulo": "Heridas por embarcaciones y artes de pesca: las cicatrices de las mantarrayas del Caribe mexicano revelan los límites de la protección marina",
@@ -8502,7 +8502,7 @@ const articulos = [
     "url": "https://es.mongabay.com/2016/07/el-misterioso-yaguarundi/"
   },
   {
-    "titulo": "Última actualización automática - Fri Dec 18 21:36:30 2026",
+    "titulo": "Última actualización automática - Sat Dec 19 03:40:42 2026",
     "imagen": "",
     "fecha": "",
     "url": "#"
