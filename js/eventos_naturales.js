@@ -42,6 +42,48 @@ const eventosNaturales = [
     "lon": -76.16992
   },
   {
+    "tipo": "Incendio",
+    "fecha": "2026-12-21",
+    "hora": "21:08",
+    "lat": -12.74254,
+    "lon": -74.41219
+  },
+  {
+    "tipo": "Incendio",
+    "fecha": "2026-12-21",
+    "hora": "21:08",
+    "lat": -11.2749,
+    "lon": -75.76501
+  },
+  {
+    "tipo": "Incendio",
+    "fecha": "2026-12-21",
+    "hora": "21:08",
+    "lat": -11.00591,
+    "lon": -74.78248
+  },
+  {
+    "tipo": "Incendio",
+    "fecha": "2026-12-21",
+    "hora": "21:10",
+    "lat": -8.33268,
+    "lon": -75.00715
+  },
+  {
+    "tipo": "Incendio",
+    "fecha": "2026-12-21",
+    "hora": "21:10",
+    "lat": -8.22978,
+    "lon": -74.71111
+  },
+  {
+    "tipo": "Incendio",
+    "fecha": "2026-12-21",
+    "hora": "21:10",
+    "lat": -8.05926,
+    "lon": -75.09963
+  },
+  {
     "tipo": "Sismo",
     "fecha": "2026-12-21T18:13:29.933Z",
     "lugar": "48 km NNW of La Peca, Peru",
