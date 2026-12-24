@@ -50,6 +50,14 @@ const eventosNaturales = [
   },
   {
     "tipo": "Sismo",
+    "fecha": "2026-12-24T07:40:46.161Z",
+    "lugar": "83 km ENE of Puerto Ocopa, Peru",
+    "magnitud": "4.5",
+    "lat": -10.7401,
+    "lon": -73.6635
+  },
+  {
+    "tipo": "Sismo",
     "fecha": "2026-12-21T18:13:29.933Z",
     "lugar": "48 km NNW of La Peca, Peru",
     "magnitud": "4.3",
