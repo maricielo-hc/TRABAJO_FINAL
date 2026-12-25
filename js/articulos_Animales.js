@@ -144,7 +144,7 @@ const articulos = [
     "url": "https://es.mongabay.com/2026/11/suelo-degradado-refugio-aves-apuesta-construir-hogar-pequenas-fincas-colombia/"
   },
   {
-    "titulo": "Última actualización automática - Thu Dec 24 22:26:07 2026",
+    "titulo": "Última actualización automática - Fri Dec 25 04:16:15 2026",
     "imagen": "",
     "fecha": "",
     "url": "#"
