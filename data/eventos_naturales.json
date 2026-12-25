@@ -49,6 +49,13 @@
     "lon": -80.48592
   },
   {
+    "tipo": "Incendio",
+    "fecha": "2026-12-24",
+    "hora": "21:25",
+    "lat": -2.63581,
+    "lon": -78.64384
+  },
+  {
     "tipo": "Sismo",
     "fecha": "2026-12-24T07:40:46.161Z",
     "lugar": "83 km ENE of Puerto Ocopa, Peru",
