@@ -1,5 +1,11 @@
 const articulos = [
   {
+    "titulo": "Un felino confundido con un gato doméstico, una «serpiente ciega» y una rana venenosa: seis especies descubiertas en Latinoamérica en 2026",
+    "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/09/18233516/DSC04307-768x512.jpg",
+    "fecha": "Dec 26, 2026",
+    "url": "https://es.mongabay.com/2026/12/seis-nuevas-especies-descubiertas-latinoamerica-2026/"
+  },
+  {
     "titulo": "Los jaguares no son tan solitarios como se creía: se juntan para acicalarse, jugar y cazar en el Pantanal, revela estudio",
     "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/12/24144939/Unrelated-males-grooming-2-1800x1012-1-768x512.jpg",
     "fecha": "Dec 24, 2026",
@@ -138,13 +144,7 @@ const articulos = [
     "url": "https://es.mongabay.com/custom-story/2026/11/reportaje-fotografico-perro-fantasma-bolivia-zorro-enano-mexico-misteriosos-canidos-ciencia-busca-conocer/"
   },
   {
-    "titulo": "De suelo degradado a refugio de aves: una apuesta por construir un hogar en pequeñas fincas de Colombia",
-    "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2019/06/22020503/Iguaza-careta-dendrocygna-viudata-3Calidris-768x512.jpg",
-    "fecha": "Nov 26, 2026",
-    "url": "https://es.mongabay.com/2026/11/suelo-degradado-refugio-aves-apuesta-construir-hogar-pequenas-fincas-colombia/"
-  },
-  {
-    "titulo": "Última actualización automática - Sat Dec 26 12:17:25 2026",
+    "titulo": "Última actualización automática - Sat Dec 26 21:17:58 2026",
     "imagen": "",
     "fecha": "",
     "url": "#"
