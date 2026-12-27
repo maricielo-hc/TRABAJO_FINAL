@@ -70,6 +70,27 @@ const eventosNaturales = [
     "lon": -80.17012
   },
   {
+    "tipo": "Incendio",
+    "fecha": "2026-12-27",
+    "hora": "09:24",
+    "lat": -1.9995,
+    "lon": -78.33218
+  },
+  {
+    "tipo": "Incendio",
+    "fecha": "2026-12-27",
+    "hora": "09:24",
+    "lat": -2.00994,
+    "lon": -78.33336
+  },
+  {
+    "tipo": "Incendio",
+    "fecha": "2026-12-27",
+    "hora": "09:24",
+    "lat": -2.01283,
+    "lon": -78.31358
+  },
+  {
     "tipo": "Sismo",
     "fecha": "2026-12-26T21:43:56.117Z",
     "lugar": "70 km W of San Juan, Peru",
