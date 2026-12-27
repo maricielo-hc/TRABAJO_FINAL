@@ -92,6 +92,14 @@
   },
   {
     "tipo": "Sismo",
+    "fecha": "2026-12-27T10:23:53.874Z",
+    "lugar": "41 km ENE of Palca, Peru",
+    "magnitud": "4.4",
+    "lat": -17.6701,
+    "lon": -69.5829
+  },
+  {
+    "tipo": "Sismo",
     "fecha": "2026-12-26T21:43:56.117Z",
     "lugar": "70 km W of San Juan, Peru",
     "magnitud": "4.2",
