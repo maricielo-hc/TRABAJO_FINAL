@@ -92,6 +92,14 @@ const eventosNaturales = [
   },
   {
     "tipo": "Sismo",
+    "fecha": "2026-12-28T02:10:39.402Z",
+    "lugar": "24 km WSW of Apongo, Peru",
+    "magnitud": "4.6",
+    "lat": -14.0998,
+    "lon": -74.1448
+  },
+  {
+    "tipo": "Sismo",
     "fecha": "2026-12-27T10:23:53.874Z",
     "lugar": "41 km ENE of Palca, Peru",
     "magnitud": "4.4",
