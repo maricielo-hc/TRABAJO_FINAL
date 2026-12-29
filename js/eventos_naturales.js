@@ -1,26 +1,5 @@
 const eventosNaturales = [
   {
-    "tipo": "Incendio",
-    "fecha": "2026-12-27",
-    "hora": "09:24",
-    "lat": -1.9995,
-    "lon": -78.33218
-  },
-  {
-    "tipo": "Incendio",
-    "fecha": "2026-12-27",
-    "hora": "09:24",
-    "lat": -2.00994,
-    "lon": -78.33336
-  },
-  {
-    "tipo": "Incendio",
-    "fecha": "2026-12-27",
-    "hora": "09:24",
-    "lat": -2.01283,
-    "lon": -78.31358
-  },
-  {
     "tipo": "Sismo",
     "fecha": "2026-12-28T02:10:39.402Z",
     "lugar": "24 km WSW of Apongo, Peru",
