@@ -1,5 +1,12 @@
 [
   {
+    "tipo": "Incendio",
+    "fecha": "2026-12-31",
+    "hora": "08:41",
+    "lat": -13.78472,
+    "lon": -76.16559
+  },
+  {
     "tipo": "Sismo",
     "fecha": "2026-12-28T02:10:39.402Z",
     "lugar": "24 km WSW of Apongo, Peru",
@@ -30,13 +37,5 @@
     "magnitud": "4.2",
     "lat": -4.9291,
     "lon": -77.1455
-  },
-  {
-    "tipo": "Sismo",
-    "fecha": "2026-12-24T07:40:46.161Z",
-    "lugar": "83 km ENE of Puerto Ocopa, Peru",
-    "magnitud": "4.5",
-    "lat": -10.7401,
-    "lon": -73.6635
   }
 ]
