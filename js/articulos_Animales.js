@@ -2,7 +2,7 @@ const articulos = [
   {
     "titulo": "Orcas que devoran tiburones y pingüinos que recorren miles de kilómetros: seis sorprendentes hallazgos sobre fauna en 2026",
     "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/01/28201141/00-Orcas_hunting_white_sharks_VI_Photo_by_Marco_Villegas-768x512.jpg",
-    "fecha": "Dec 30, 2026",
+    "fecha": "Dec 31, 2026",
     "url": "https://es.mongabay.com/2026/12/orcas-devoran-tiburones-pinguinos-recorren-miles-kilometros-seis-sorprendentes-hallazgos-fauna-2026/"
   },
   {
@@ -144,7 +144,7 @@ const articulos = [
     "url": "https://es.mongabay.com/2026/12/monitoreo-comunidad-pesquera-registrar-primera-vez-raya-san-blas-guatemala/"
   },
   {
-    "titulo": "Última actualización automática - Thu Dec 31 13:47:29 2026",
+    "titulo": "Última actualización automática - Thu Dec 31 23:02:58 2026",
     "imagen": "",
     "fecha": "",
     "url": "#"
