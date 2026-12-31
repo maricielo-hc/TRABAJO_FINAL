@@ -144,7 +144,7 @@ const articulos = [
     "url": "https://es.mongabay.com/2026/12/monitoreo-comunidad-pesquera-registrar-primera-vez-raya-san-blas-guatemala/"
   },
   {
-    "titulo": "Última actualización automática - Wed Dec 30 23:43:34 2026",
+    "titulo": "Última actualización automática - Thu Dec 31 04:44:43 2026",
     "imagen": "",
     "fecha": "",
     "url": "#"
