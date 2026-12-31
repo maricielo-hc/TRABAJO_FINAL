@@ -7,6 +7,13 @@
     "lon": -76.16559
   },
   {
+    "tipo": "Incendio",
+    "fecha": "2026-12-31",
+    "hora": "20:55",
+    "lat": -9.11502,
+    "lon": -73.45425
+  },
+  {
     "tipo": "Sismo",
     "fecha": "2026-12-28T02:10:39.402Z",
     "lugar": "24 km WSW of Apongo, Peru",
